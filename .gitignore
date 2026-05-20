@@ -1,0 +1,15 @@
+.next
+node_modules
+.env
+.env.local
+*.tsbuildinfo
+data/*
+!data/.gitkeep
+storage/audio/*
+storage/scripts/*
+storage/exports/*
+storage/uploads/*
+!storage/audio/.gitkeep
+!storage/scripts/.gitkeep
+!storage/exports/.gitkeep
+!storage/uploads/.gitkeep
