@@ -2,6 +2,11 @@
 
 AI voice director for product demos. A local-first Next.js app for creating personal demo voiceovers.
 
+https://youtu.be/N2ymYrBpves
+
+[![Plulto CLI Demo](https://github.com/user-attachments/assets/62001263-bd5d-4c6f-b469-0f1766b9efa0)](https://youtu.be/N2ymYrBpves)
+
+
 ## Local Foundation
 
 - Next.js + TypeScript
